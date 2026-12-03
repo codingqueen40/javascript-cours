@@ -9,6 +9,7 @@
 Le code de la série YouTube **« JavaScript 2026, de zéro à ton premier projet »** de [Codingqueen40](https://www.youtube.com/@codingqueen40).
 
 Épisode après épisode, on y construit **Code Streak** : une mini-app qui compte tes jours de code d'affilée et t'encourage.
+À l'épisode 5 arrive une 2ᵉ mini-app, **Budget malin 💶**, qui calcule ton « reste à vivre » du mois.
 
 > 💡 **Mon conseil :** regarde la vidéo et **tape le code toi-même**. C'est comme ça que tes doigts apprennent. Ce dépôt est là pour vérifier ton code, ou pour te débloquer.
 
@@ -21,7 +22,8 @@ javascript-cours/
 ├── episode-01/   → tout se passe dans la console (console.js = aide-mémoire)
 ├── episode-02/   → Code Streak en 3 fichiers : index.html, style.css, script.js
 ├── episode-03/   → + le record et l'objectif · demos-console.js
-└── episode-04/   → + le champ objectif réglable, Number() · demos-console.js
+├── episode-04/   → + le champ objectif réglable, Number() · demos-console.js
+└── episode-05/   → + la validation de l'objectif, jours++ · budget-malin/ (nouveau projet) · demos-console.js
 ```
 
 Pour copier un fichier : ouvre-le, puis clique sur l'icône **Copier** (*Copy raw file*) en haut à droite du code.
@@ -29,7 +31,7 @@ Pour copier un fichier : ouvre-le, puis clique sur l'icône **Copier** (*Copy ra
 ### Faire tourner Code Streak chez toi
 
 1. Récupère les fichiers : bouton vert **Code** › **Download ZIP** en haut de cette page, puis décompresse le dossier
-   et garde le dossier de l'épisode qui t'intéresse (par exemple `episode-04`).
+   et garde le dossier de l'épisode qui t'intéresse (par exemple `episode-05`).
    *(Tu connais Git ? `git clone https://github.com/codingqueen40/javascript-cours.git`)*
 2. Ouvre ce dossier d'épisode dans **VS Code** (Fichier › Ouvrir le dossier…). Si un bandeau « mode Restreint » apparaît, fais confiance au dossier.
 3. Ouvre `index.html`, puis lance l'aperçu avec l'extension **Live Preview** : clic droit sur `index.html` › **Show Preview**.
@@ -42,7 +44,8 @@ Pour copier un fichier : ouvre-le, puis clique sur l'icône **Copier** (*Copy ra
 | 2 | Ton atelier de dev + Code Streak en 3 fichiers | VS Code et Live Preview, une page HTML ligne par ligne, JavaScript dans son propre fichier, le bug du `<head>` et `defer`, 5 règles de syntaxe | [episode-02](episode-02/) |
 | 3 | Variables : `let`, `const`… et le procès de `var` | déclarer, initialiser, réaffecter, `let` ou `const`, la portée, les pièges de `var`, bien nommer ses variables | [episode-03](episode-03/) |
 | 4 | Les types de données : pourquoi 7 + 1 = 71 | les 7 types primitifs et `typeof`, `NaN` et la précision des nombres, `BigInt`, `null` ou `undefined`, le piège du `+` (coercitions), `Number()` | [episode-04](episode-04/) |
-| 5 | Les opérateurs (et les pièges de `==`) | à venir | |
+| 5 | Les opérateurs : `==` ou `===` ? | calculer (`%` = le reste), `+=` et `++`, comparer avec `===`, `&&` `\|\|` `!`, `??` et `?.`, la validation des entrées, une 2ᵉ mini-app : Budget malin | [episode-05](episode-05/) |
+| 6 | Les conditions : `if`, `else if`, `switch` | à venir | |
 
 Toutes les vidéos sont sur la chaîne : [youtube.com/@codingqueen40](https://www.youtube.com/@codingqueen40)
 
@@ -67,6 +70,7 @@ Je suis Ingrid, Codingqueen40. On construit pour apprendre 💛
 The code for the YouTube series **"JavaScript 2026, from zero to your first project"** by [Codingqueen40](https://www.youtube.com/@codingqueen40).
 
 Episode after episode, we build **Code Streak**: a mini-app that counts your coding days in a row and cheers you on.
+Episode 5 adds a 2nd mini-app, **Budget malin 💶** (*Smart budget*), which works out what you have left to live on this month.
 
 > 🗣️ **The videos are in French**, and so are the variable names and code comments (`jours` = days, `message`, `record`…). The code itself is standard JavaScript and works anywhere.
 
@@ -81,7 +85,8 @@ javascript-cours/
 ├── episode-01/   → everything happens in the console (console.js = cheat sheet)
 ├── episode-02/   → Code Streak in 3 files: index.html, style.css, script.js
 ├── episode-03/   → + the record and the goal · demos-console.js
-└── episode-04/   → + the adjustable goal field, Number() · demos-console.js
+├── episode-04/   → + the adjustable goal field, Number() · demos-console.js
+└── episode-05/   → + goal validation, jours++ · budget-malin/ (new project) · demos-console.js
 ```
 
 To copy a file: open it, then click the **Copy raw file** icon at the top right of the code.
@@ -89,7 +94,7 @@ To copy a file: open it, then click the **Copy raw file** icon at the top right 
 ### Run Code Streak on your computer
 
 1. Get the files: green **Code** button › **Download ZIP** at the top of this page, unzip it,
-   and keep the folder of the episode you want (for example `episode-04`).
+   and keep the folder of the episode you want (for example `episode-05`).
    *(Know Git? `git clone https://github.com/codingqueen40/javascript-cours.git`)*
 2. Open that episode folder in **VS Code** (File › Open Folder…). If a "Restricted Mode" banner shows up, trust the folder.
 3. Open `index.html`, then start the preview with the **Live Preview** extension: right-click `index.html` › **Show Preview**.
@@ -102,7 +107,8 @@ To copy a file: open it, then click the **Copy raw file** icon at the top right 
 | 2 | Your dev workshop + Code Streak in 3 files | VS Code and Live Preview, an HTML page line by line, JavaScript in its own file, the `<head>` bug and `defer`, 5 syntax rules | [episode-02](episode-02/) |
 | 3 | Variables: `let`, `const`… and the trial of `var` | declaring, initializing, reassigning, `let` or `const`, scope, the traps of `var`, naming your variables well | [episode-03](episode-03/) |
 | 4 | Data types: why 7 + 1 = 71 | the 7 primitive types and `typeof`, `NaN` and number precision, `BigInt`, `null` vs `undefined`, the `+` trap (type coercion), `Number()` | [episode-04](episode-04/) |
-| 5 | Operators (and the traps of `==`) | coming soon | |
+| 5 | Operators: `==` or `===`? | arithmetic (`%` = the remainder), `+=` and `++`, comparing with `===`, `&&` `\|\|` `!`, `??` and `?.`, input validation, a 2nd mini-app: Budget malin | [episode-05](episode-05/) |
+| 6 | Conditions: `if`, `else if`, `switch` | coming soon | |
 
 All the videos are on the channel: [youtube.com/@codingqueen40](https://www.youtube.com/@codingqueen40)
 
