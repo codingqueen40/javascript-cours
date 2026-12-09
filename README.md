@@ -10,6 +10,7 @@ Le code de la série YouTube **« JavaScript 2026, de zéro à ton premier proje
 
 Épisode après épisode, on y construit **Code Streak** : une mini-app qui compte tes jours de code d'affilée et t'encourage.
 À l'épisode 5 arrive une 2ᵉ mini-app, **Budget malin 💶**, qui calcule ton « reste à vivre » du mois.
+À l'épisode 6, une 3ᵉ : **Quiz métier tech 🔮**, qui te dit quel métier tech te ressemble.
 
 > 💡 **Mon conseil :** regarde la vidéo et **tape le code toi-même**. C'est comme ça que tes doigts apprennent. Ce dépôt est là pour vérifier ton code, ou pour te débloquer.
 
@@ -23,7 +24,8 @@ javascript-cours/
 ├── episode-02/   → Code Streak en 3 fichiers : index.html, style.css, script.js
 ├── episode-03/   → + le record et l'objectif · demos-console.js
 ├── episode-04/   → + le champ objectif réglable, Number() · demos-console.js
-└── episode-05/   → + la validation de l'objectif, jours++ · budget-malin/ (nouveau projet) · demos-console.js
+├── episode-05/   → + la validation de l'objectif, jours++ · budget-malin/ (nouveau projet) · demos-console.js
+└── episode-06/   → budget-malin/ + le champ « Personnes » · quiz-metier/ (nouveau projet) · demos-console.js
 ```
 
 Pour copier un fichier : ouvre-le, puis clique sur l'icône **Copier** (*Copy raw file*) en haut à droite du code.
@@ -45,7 +47,8 @@ Pour copier un fichier : ouvre-le, puis clique sur l'icône **Copier** (*Copy ra
 | 3 | Variables : `let`, `const`… et le procès de `var` | déclarer, initialiser, réaffecter, `let` ou `const`, la portée, les pièges de `var`, bien nommer ses variables | [episode-03](episode-03/) |
 | 4 | Les types de données : pourquoi 7 + 1 = 71 | les 7 types primitifs et `typeof`, `NaN` et la précision des nombres, `BigInt`, `null` ou `undefined`, le piège du `+` (coercitions), `Number()` | [episode-04](episode-04/) |
 | 5 | Les opérateurs : `==` ou `===` ? | calculer (`%` = le reste), `+=` et `++`, comparer avec `===`, `&&` `\|\|` `!`, `??` et `?.`, la validation des entrées, une 2ᵉ mini-app : Budget malin | [episode-05](episode-05/) |
-| 6 | Les conditions : `if`, `else if`, `switch` | à venir | |
+| 6 | Les conditions : `if`, `else`, `switch` | `if` / `else`, `else if` (l'escalier), truthy / falsy (les 6 valeurs « fausses »), le ternaire, `switch` et la cascade, les clauses de garde, une 3ᵉ mini-app : Quiz métier tech | [episode-06](episode-06/) |
+| 7 | Les boucles | à venir | |
 
 Toutes les vidéos sont sur la chaîne : [youtube.com/@codingqueen40](https://www.youtube.com/@codingqueen40)
 
@@ -71,6 +74,7 @@ The code for the YouTube series **"JavaScript 2026, from zero to your first proj
 
 Episode after episode, we build **Code Streak**: a mini-app that counts your coding days in a row and cheers you on.
 Episode 5 adds a 2nd mini-app, **Budget malin 💶** (*Smart budget*), which works out what you have left to live on this month.
+Episode 6 adds a 3rd one: **Quiz métier tech 🔮** (*Tech job quiz*), which tells you which tech job suits you.
 
 > 🗣️ **The videos are in French**, and so are the variable names and code comments (`jours` = days, `message`, `record`…). The code itself is standard JavaScript and works anywhere.
 
@@ -86,7 +90,8 @@ javascript-cours/
 ├── episode-02/   → Code Streak in 3 files: index.html, style.css, script.js
 ├── episode-03/   → + the record and the goal · demos-console.js
 ├── episode-04/   → + the adjustable goal field, Number() · demos-console.js
-└── episode-05/   → + goal validation, jours++ · budget-malin/ (new project) · demos-console.js
+├── episode-05/   → + goal validation, jours++ · budget-malin/ (new project) · demos-console.js
+└── episode-06/   → budget-malin/ + the "Personnes" field · quiz-metier/ (new project) · demos-console.js
 ```
 
 To copy a file: open it, then click the **Copy raw file** icon at the top right of the code.
@@ -108,7 +113,8 @@ To copy a file: open it, then click the **Copy raw file** icon at the top right 
 | 3 | Variables: `let`, `const`… and the trial of `var` | declaring, initializing, reassigning, `let` or `const`, scope, the traps of `var`, naming your variables well | [episode-03](episode-03/) |
 | 4 | Data types: why 7 + 1 = 71 | the 7 primitive types and `typeof`, `NaN` and number precision, `BigInt`, `null` vs `undefined`, the `+` trap (type coercion), `Number()` | [episode-04](episode-04/) |
 | 5 | Operators: `==` or `===`? | arithmetic (`%` = the remainder), `+=` and `++`, comparing with `===`, `&&` `\|\|` `!`, `??` and `?.`, input validation, a 2nd mini-app: Budget malin | [episode-05](episode-05/) |
-| 6 | Conditions: `if`, `else if`, `switch` | coming soon | |
+| 6 | Conditions: `if`, `else`, `switch` | `if` / `else`, `else if` (the staircase), truthy / falsy (the 6 "false" values), the ternary, `switch` and fall-through, guard clauses, a 3rd mini-app: Quiz métier tech | [episode-06](episode-06/) |
+| 7 | Loops | coming soon | |
 
 All the videos are on the channel: [youtube.com/@codingqueen40](https://www.youtube.com/@codingqueen40)
 
