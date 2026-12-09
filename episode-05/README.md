@@ -77,7 +77,7 @@ puis clic droit sur `index.html` › **Show Preview**. Rien à installer, tes ch
 Ajoute un 4ᵉ champ à Budget malin dans `index.html` : « Personnes dans le foyer ». Puis, dans `script.js`, dans la fonction du clic,
 affiche **en plus** le reste à vivre **par personne**. Attention au piège : champ vide ou à `0`, tu divises par zéro… et JavaScript
 répond `Infinity`. Si le nombre de personnes est **vide, ou plus petit ou égal à 0**, n'affiche pas le « par personne ».
-Solution au début de l'épisode 6.
+Solution au début de l'épisode 6 : [episode-06/budget-malin](../episode-06/budget-malin/).
 
 ⬅️ [Tous les épisodes](../README.md#fr)
 
@@ -162,6 +162,6 @@ then right-click `index.html` › **Show Preview**. Nothing to install, your num
 Add a 4th field to Budget malin in `index.html`: "Personnes dans le foyer" (*People in the household*). Then, in `script.js`, inside the click function,
 **also** show what's left **per person**. Watch out for the trap: with an empty field or `0`, you divide by zero… and JavaScript
 answers `Infinity`. If the number of people is **empty, or less than or equal to 0**, don't show the "per person" part.
-Solution at the start of episode 6.
+Solution at the start of episode 6: [episode-06/budget-malin](../episode-06/budget-malin/).
 
 ⬅️ [All episodes](../README.md#en)

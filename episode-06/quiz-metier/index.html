@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz métier tech</title>
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <main>
+        <h1>Quel métier tech pour toi ? 🔮</h1>
+        <p>
+            <label for="reflexe">Devant une nouvelle appli, ton premier réflexe :</label>
+            <select id="reflexe">
+                <option value="">-- Choisis --</option>
+                <option value="beau">Je regarde si elle est belle</option>
+                <option value="simple">Je teste si elle est simple à utiliser</option>
+                <option value="coulisses">Je me demande comment elle marche derrière</option>
+                <option value="faille">Je me demande comment on pourrait la pirater 😏</option>
+            </select>
+        </p>
+        <p>
+            <label for="heures">Heures par semaine pour apprendre :</label>
+            <input id="heures" type="number" min="0">
+        </p>
+        <button id="btn-resultat">Découvrir mon métier</button>
+        <p id="resultat"></p>
+    </main>
+</body>
+</html>
