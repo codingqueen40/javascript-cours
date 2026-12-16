@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Budget malin</title>
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <main>
+        <h1>Budget malin 💶</h1>
+        <p>
+            <label for="revenus">Revenus du mois (€) :</label>
+            <input id="revenus" type="number" min="0">
+        </p>
+        <p>
+            <label for="depenses">Dépenses fixes du mois (€) :</label>
+            <input id="depenses" type="number" min="0">
+        </p>
+        <p>
+            <label for="courses">Courses par semaine (€) :</label>
+            <input id="courses" type="number" min="0">
+        </p>
+        <p>
+            <label for="personnes">Personnes dans le foyer :</label>
+            <input id="personnes" type="number" min="1">
+        </p>
+        <button id="btn-calcul">Calculer mon reste à vivre</button>
+        <p id="resultat"></p>
+    </main>
+</body>
+</html>
