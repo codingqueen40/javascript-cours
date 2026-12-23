@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ma trousse à outils</title>
+  <script src="outils.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Ma trousse à outils 🧰</h1>
+
+    <section>
+      <h2>⏱️ Mon temps de code</h2>
+      <label for="minutes">Minutes de code cette semaine :</label>
+      <input id="minutes" type="number" min="0">
+      <button id="btn-duree">Convertir</button>
+      <p id="duree"></p>
+    </section>
+
+    <section>
+      <h2>📊 Ma progression dans la série</h2>
+      <label for="episodes">Épisodes terminés (sur 34) :</label>
+      <input id="episodes" type="number" min="0" max="34">
+      <button id="btn-progression">Calculer</button>
+      <progress id="barre" max="100" value="0"></progress>
+      <p id="progression"></p>
+    </section>
+
+    <section>
+      <h2>🍅 Mes pomodoros du jour</h2>
+      <button id="btn-pomodoro">+1 pomodoro</button>
+      <p id="pomodoros">Pas encore de pomodoro aujourd'hui.</p>
+    </section>
+  </main>
+</body>
+</html>

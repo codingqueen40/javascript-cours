@@ -12,6 +12,7 @@ Le code de la série YouTube **« JavaScript 2026, de zéro à ton premier proje
 À l'épisode 5 arrive une 2ᵉ mini-app, **Budget malin 💶**, qui calcule ton « reste à vivre » du mois.
 À l'épisode 6, une 3ᵉ : **Quiz métier tech 🔮**, qui te dit quel métier tech te ressemble.
 À l'épisode 7, une 4ᵉ : **Planning de révision 📚**, qui te prépare un planning jour par jour avant ton examen.
+À l'épisode 8, une 5ᵉ : **Ma trousse à outils 🧰**, ta première bibliothèque de fonctions.
 
 > 💡 **Mon conseil :** regarde la vidéo et **tape le code toi-même**. C'est comme ça que tes doigts apprennent. Ce dépôt est là pour vérifier ton code, ou pour te débloquer.
 
@@ -27,7 +28,8 @@ javascript-cours/
 ├── episode-04/   → + le champ objectif réglable, Number() · demos-console.js
 ├── episode-05/   → + la validation de l'objectif, jours++ · budget-malin/ (nouveau projet) · demos-console.js
 ├── episode-06/   → budget-malin/ + le champ « Personnes » · quiz-metier/ (nouveau projet) · demos-console.js
-└── episode-07/   → quiz-metier/ + la 5ᵉ réponse et le prénom · planning-revision/ (nouveau projet) · demos-console.js
+├── episode-07/   → quiz-metier/ + la 5ᵉ réponse et le prénom · planning-revision/ (nouveau projet) · demos-console.js
+└── episode-08/   → planning-revision/ + « Boucles », l'examen blanc et le rythme de repos · trousse-outils/ (nouveau projet) · demos-console.js
 ```
 
 Pour copier un fichier : ouvre-le, puis clique sur l'icône **Copier** (*Copy raw file*) en haut à droite du code.
@@ -51,7 +53,8 @@ Pour copier un fichier : ouvre-le, puis clique sur l'icône **Copier** (*Copy ra
 | 5 | Les opérateurs : `==` ou `===` ? | calculer (`%` = le reste), `+=` et `++`, comparer avec `===`, `&&` `\|\|` `!`, `??` et `?.`, la validation des entrées, une 2ᵉ mini-app : Budget malin | [episode-05](episode-05/) |
 | 6 | Les conditions : `if`, `else`, `switch` | `if` / `else`, `else if` (l'escalier), truthy / falsy (les 6 valeurs « fausses »), le ternaire, `switch` et la cascade, les clauses de garde, une 3ᵉ mini-app : Quiz métier tech | [episode-06](episode-06/) |
 | 7 | Les boucles : `for`, `while`, `for…of` | `for` et son compteur, `while` et `do…while`, la boucle infinie, les tableaux et l'erreur de un, `for…of` ou `for…in`, `break` et `continue`, `forEach` / `map` / `filter` (découverte), une 4ᵉ mini-app : Planning de révision | [episode-07](episode-07/) |
-| 8 | Les fonctions | à venir | |
+| 8 | Les fonctions | écrire et appeler une fonction, paramètres et arguments, `return` (et le piège du retour à la ligne), les fonctions fléchées, les valeurs par défaut et `...rest`, la portée et les closures, `eval` : jamais, une 5ᵉ mini-app : Ma trousse à outils | [episode-08](episode-08/) |
+| 9 | Les nombres | à venir | |
 
 Toutes les vidéos sont sur la chaîne : [youtube.com/@codingqueen40](https://www.youtube.com/@codingqueen40)
 
@@ -79,6 +82,7 @@ Episode after episode, we build **Code Streak**: a mini-app that counts your cod
 Episode 5 adds a 2nd mini-app, **Budget malin 💶** (*Smart budget*), which works out what you have left to live on this month.
 Episode 6 adds a 3rd one: **Quiz métier tech 🔮** (*Tech job quiz*), which tells you which tech job suits you.
 Episode 7 adds a 4th one: **Planning de révision 📚** (*Revision planner*), which builds a day-by-day plan before your exam.
+Episode 8 adds a 5th one: **Ma trousse à outils 🧰** (*My toolbox*), your first library of functions.
 
 > 🗣️ **The videos are in French**, and so are the variable names and code comments (`jours` = days, `message`, `record`…). The code itself is standard JavaScript and works anywhere.
 
@@ -96,7 +100,8 @@ javascript-cours/
 ├── episode-04/   → + the adjustable goal field, Number() · demos-console.js
 ├── episode-05/   → + goal validation, jours++ · budget-malin/ (new project) · demos-console.js
 ├── episode-06/   → budget-malin/ + the "Personnes" field · quiz-metier/ (new project) · demos-console.js
-└── episode-07/   → quiz-metier/ + the 5th answer and the first name · planning-revision/ (new project) · demos-console.js
+├── episode-07/   → quiz-metier/ + the 5th answer and the first name · planning-revision/ (new project) · demos-console.js
+└── episode-08/   → planning-revision/ + "Boucles", the mock exam and the rest rhythm · trousse-outils/ (new project) · demos-console.js
 ```
 
 To copy a file: open it, then click the **Copy raw file** icon at the top right of the code.
@@ -120,7 +125,8 @@ To copy a file: open it, then click the **Copy raw file** icon at the top right 
 | 5 | Operators: `==` or `===`? | arithmetic (`%` = the remainder), `+=` and `++`, comparing with `===`, `&&` `\|\|` `!`, `??` and `?.`, input validation, a 2nd mini-app: Budget malin | [episode-05](episode-05/) |
 | 6 | Conditions: `if`, `else`, `switch` | `if` / `else`, `else if` (the staircase), truthy / falsy (the 6 "false" values), the ternary, `switch` and fall-through, guard clauses, a 3rd mini-app: Quiz métier tech | [episode-06](episode-06/) |
 | 7 | Loops: `for`, `while`, `for…of` | `for` and its counter, `while` and `do…while`, the infinite loop, arrays and the off-by-one error, `for…of` or `for…in`, `break` and `continue`, `forEach` / `map` / `filter` (first look), a 4th mini-app: Planning de révision | [episode-07](episode-07/) |
-| 8 | Functions | coming soon | |
+| 8 | Functions | writing and calling a function, parameters and arguments, `return` (and the line-break trap), arrow functions, default values and `...rest`, scope and closures, `eval`: never, a 5th mini-app: Ma trousse à outils | [episode-08](episode-08/) |
+| 9 | Numbers | coming soon | |
 
 All the videos are on the channel: [youtube.com/@codingqueen40](https://www.youtube.com/@codingqueen40)
 
